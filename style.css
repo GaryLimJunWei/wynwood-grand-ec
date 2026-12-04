@@ -35,3 +35,25 @@ dialog{padding:0;color:var(--ink);background:var(--paper);border:1px solid #bba6
 .guide-article ul.timeline{list-style:none;padding:0;margin:8px 0 10px;max-width:68ch}
 .guide-article ul.timeline li{border-top:1px solid var(--line);padding:10px 0}
 .guide-article .timeline-note{margin-top:0}
+
+/* SEO batch 2 (2026-12-05): smaller hero background on phones and tablets */
+@media(max-width:760px){.hero{background-image:linear-gradient(90deg,#0a1c15cb,transparent 83%),linear-gradient(0deg,#071b135e,transparent 42%),url(courtyard-828.webp)}}
+@media(min-width:761px) and (max-width:1200px){.hero{background-image:linear-gradient(90deg,#0a1c15cb,transparent 83%),linear-gradient(0deg,#071b135e,transparent 42%),url(courtyard-1100.webp)}}
+
+/* SEO batch 2 (2026-12-05): data tables for fact sheet, unit mix and EC rules */
+.table-wrap{overflow-x:auto;max-width:100%;margin:14px 0 16px;-webkit-overflow-scrolling:touch}
+table.data-table{border-collapse:collapse;width:100%;font-size:15px;line-height:1.45;text-align:left}
+table.data-table caption{text-align:left;font-size:13px;opacity:.8;margin:0 0 8px}
+table.data-table th,table.data-table td{border-bottom:1px solid var(--line);padding:9px 10px;vertical-align:top}
+table.data-table thead th{border-bottom:2px solid #bba98a;font-weight:600}
+table.data-table tbody th,table.data-table tfoot th{font-weight:600}
+table.data-table tfoot th,table.data-table tfoot td{border-top:2px solid #bba98a}
+.guide-article ol.steps{max-width:68ch;padding-left:1.3em}
+.guide-article ol.steps li{margin:0 0 8px}
+.guide-article ul.nearby{max-width:68ch}
+.project-facts{max-width:1100px;margin:0 auto}
+.project-facts .table-wrap{max-width:900px}
+
+.project-facts h2{font-size:clamp(34px,4.5vw,60px);line-height:1.1;margin:18px 0 20px}
+
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
