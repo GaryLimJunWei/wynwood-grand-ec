@@ -23,3 +23,15 @@ dialog{padding:0;color:var(--ink);background:var(--paper);border:1px solid #bba6
 .guide-page header{position:static;background:#203b30;padding:17px 6vw}.guide-article{max-width:850px;margin:0 auto;padding:clamp(32px,6vw,85px) 6vw}.guide-article h1{font-size:clamp(42px,6vw,75px);line-height:1.05;letter-spacing:-.045em;margin:25px 0 12px}.guide-article h2{font-size:clamp(27px,3vw,39px);line-height:1.15;margin:36px 0 12px}.guide-article p{max-width:68ch}.guide-article .byline,.guide-article .sources{font-size:13px}.guide-article .intro{font:22px/1.45 Georgia,serif}.sources a{text-decoration:underline}.guide-page .guide-links{background:#eeede3}
 
 .language{color:white;font-size:14px;white-space:nowrap}.chinese h1,.chinese h2{letter-spacing:normal;line-height:1.3}.chinese p{line-height:1.85}.psf{border-block:1px solid var(--line);padding:8px 0 22px}.psf form{display:flex;align-items:end;gap:12px;flex-wrap:wrap}.psf label{display:grid;gap:5px;font-size:14px}.psf input,.psf select{max-width:165px;padding:10px;border:1px solid #aaa99a;font:inherit;background:white}.psf button{cursor:pointer;border:0}.psf output{display:block;margin-top:12px;font-weight:600}@media(max-width:760px){header{gap:8px}.language{font-size:13px}.psf input,.psf select{max-width:145px}}
+
+/* SEO batch 1 (2026-12-05): visible breadcrumbs on guide pages */
+.breadcrumbs{font-size:13px;margin:0 0 6px}
+.breadcrumbs ol{list-style:none;display:flex;flex-wrap:wrap;gap:6px;margin:0;padding:0}
+.breadcrumbs li+li::before{content:"›";margin-right:6px;opacity:.7}
+.breadcrumbs a{text-decoration:underline;text-underline-offset:3px}
+.breadcrumbs li[aria-current="page"]{opacity:.8}
+
+/* SEO batch 1 (2026-12-05): reported launch timeline on showflat-launch-dates page */
+.guide-article ul.timeline{list-style:none;padding:0;margin:8px 0 10px;max-width:68ch}
+.guide-article ul.timeline li{border-top:1px solid var(--line);padding:10px 0}
+.guide-article .timeline-note{margin-top:0}
