@@ -1,61 +1,61 @@
 # Wynwood Grand EC website — SEO change log
 
 ## 2026-12-04 (Fri) ~18:12 SGT — baseline audit + proposed fix (not deployed)
-- Confirmed site: https://wynwood-grand-by-gary.bronzyflute6.chatgpt.site/ (Search Console owner emails to Gary + footer CEA R074846G).
+- Confirmed site: the previous ChatGPT Sites host (Search Console owner the Search Console owner emails + footer CEA R074846G).
 - Recorded public baseline in BASELINE.md.
 - Proposed (DRAFTED only): homepage <title>, meta description, og:title, og:description and JSON-LD WebPage name/description reworded from "Wynwood Grand EC by CDL | Developer & Sales Enquiries" to "Wynwood Grand EC Buyer’s Guide | Prices, Floor Plans & Launch Dates". Patch: proposed-fix-homepage-title-meta.diff; full patched copy: proposed_index_patched.html.
-- State: drafted ✔ / deployed ✘ / verified live ✘ / indexed ✘. No source repo or deploy access found (site hosted on chatgpt.site; Gary's MacBook offline).
+- State: drafted ✔ / deployed ✘ / verified live ✘ / indexed ✘. No source repo or deploy access found (site hosted on chatgpt.site; the site owner’s laptop offline).
 - Nothing on the live site was changed.
 
 ## 2026-12-04 (Fri) ~19:50 SGT — migrate to GitHub Pages (prepared locally)
-- Gary approved (chat) moving the site to GitHub Pages and the new homepage title/description.
-- Commit 1 (local dc4e44b): full mirror of https://wynwood-grand-by-gary.bronzyflute6.chatgpt.site/ (7 pages, CSS, JS, images, robots.txt, sitemap.xml). Cloudflare-injected challenge script removed. Sub-pages placed in <slug>/index.html folders (new URLs end in "/"). Root-relative links made relative. canonical / og:url / og:image / hreflang / JSON-LD URLs / sitemap.xml / robots.txt switched to https://garylimjunwei.github.io/wynwood-grand-ec/.
+- The site owner approved (chat) moving the site to GitHub Pages and the new homepage title/description.
+- Commit 1 (local dc4e44b): full mirror of the previous ChatGPT Sites host (7 pages, CSS, JS, images, robots.txt, sitemap.xml). Cloudflare-injected challenge script removed. Sub-pages placed in <slug>/index.html folders (new URLs end in "/"). Root-relative links made relative. canonical / og:url / og:image / hreflang / JSON-LD URLs / sitemap.xml / robots.txt switched to https://garylimjunwei.github.io/wynwood-grand-ec/.
 - Commit 2 (local): approved homepage title/meta description/og/JSON-LD change applied.
-- Repo GaryLimJunWei/wynwood-grand-ec: NOT created yet — no repo-creation tool on the GitHub connector and gh CLI not logged in.
+- Repo the GitHub Pages repository: NOT created yet — no repo-creation tool on the GitHub connector and gh CLI not logged in.
 - State: drafted ✔ / deployed ✘ / verified live ✘ / indexed ✘. Old ChatGPT site untouched.
 
 ## 2026-12-05 (Sat) ~03:00 SGT — SEO improvement batch 1 (local commits, not yet published)
-- Live site confirmed on GitHub Pages: https://garylimjunwei.github.io/wynwood-grand-ec/ (repo GaryLimJunWei/wynwood-grand-ec, main). Local repo matched live byte-for-byte before this batch.
+- Live site confirmed on GitHub Pages: https://garylimjunwei.github.io/wynwood-grand-ec/ (repo the GitHub Pages repository, main). Local repo matched live byte-for-byte before this batch.
 - Correction: the earlier "plain http:// returns 500" finding was a false result from the audit box’s network proxy (Server: Pingora). Dropped; not a site issue.
 - Internal linking:
-  - Every English guide page’s "Related buyer guides" now lists all other guides, including Wynwood Grand vs Solano Grand and the Chinese guide (中文买家指南).
-  - Homepage "Buyer guides" list: added the Chinese guide.
-  - Chinese page: added a "相关买家指南" section linking to the homepage and all English guides.
-  - Contextual links added: homepage launch section → showflat/launch-dates guide; homepage location section → Woodlands Drive 17 location guide; homepage residences → prices/floor-plans guide; homepage buyer questions → prices and eligibility guides; prices page → launch-dates guide; showflat page → prices guide; eligibility page → prices guide; location page → vs Solano Grand; vs page → location guide.
-  - Visible breadcrumbs (Wynwood Grand EC › page) added on all 6 sub-pages, including Chinese.
+ - Every English guide page’s "Related buyer guides" now lists all other guides, including Wynwood Grand vs Solano Grand and the Chinese guide (中文买家指南).
+ - Homepage "Buyer guides" list: added the Chinese guide.
+ - Chinese page: added a "相关买家指南" section linking to the homepage and all English guides.
+ - Contextual links added: homepage launch section → showflat/launch-dates guide; homepage location section → Woodlands Drive 17 location guide; homepage residences → prices/floor-plans guide; homepage buyer questions → prices and eligibility guides; prices page → launch-dates guide; showflat page → prices guide; eligibility page → prices guide; location page → vs Solano Grand; vs page → location guide.
+ - Visible breadcrumbs (Wynwood Grand EC › page) added on all 6 sub-pages, including Chinese.
 - Titles/descriptions (title, meta description, og:title, og:description, JSON-LD WebPage name/description kept in sync):
-  - /prices-floor-plans/: "Wynwood Grand Price List & Floor Plans: 3–5 Bedroom Guide"
-  - /ec-eligibility-hdb-upgraders/: "Wynwood Grand EC Eligibility: Income Ceiling & HDB Upgraders"
-  - /showflat-launch-dates/: "Wynwood Grand Showflat & Launch Dates: E-Application to Booking"
-  - /woodlands-drive-17-location/: "Woodlands Drive 17 EC: Wynwood Grand near Woodlands South MRT"
-  - /wynwood-grand-vs-solano-grand/: title unchanged (already query-matched); description lightly rewritten.
-  - Homepage and Chinese page titles unchanged.
+ - /prices-floor-plans/: "Wynwood Grand Price List & Floor Plans: 3–5 Bedroom Guide"
+ - /ec-eligibility-hdb-upgraders/: "Wynwood Grand EC Eligibility: Income Ceiling & HDB Upgraders"
+ - /showflat-launch-dates/: "Wynwood Grand Showflat & Launch Dates: E-Application to Booking"
+ - /woodlands-drive-17-location/: "Woodlands Drive 17 EC: Wynwood Grand near Woodlands South MRT"
+ - /wynwood-grand-vs-solano-grand/: title unchanged (already query-matched); description lightly rewritten.
+ - Homepage and Chinese page titles unchanged.
 - Content freshness (/showflat-launch-dates/): added the reported price display on 14–15 January 2027 (source: ERA project marketing email to agents, 1 Dec 2026) in the launch paragraph, plus a 3-step reported timeline (e-application 11–27 Dec 2026 · price display 14–15 Jan 2027 · booking 16 Jan 2027) with "Dates subject to developer confirmation."
-- Structured data: Person (Gary) enriched with 林俊伟, CEA R074846G and ERA on all pages; homepage adds RealEstateAgent node (name, CEA R074846G, ERA, +65 8952 7700, wa.me/6589527700) and FAQPage built from the 3 visible "Buyer questions"; Chinese page converted to @graph with BreadcrumbList.
+- Structured data: the Person schema node enriched with , CEA R074846G and ERA on all pages; homepage adds RealEstateAgent node (name, CEA R074846G, ERA, +65 8952 7700, wa.me/6589527700) and FAQPage built from the 3 visible "Buyer questions"; Chinese page converted to @graph with BreadcrumbList.
 - Images: homepage living-room.webp width/height corrected to actual 960×1200 (was 1000×1200), alt made more descriptive; Chinese page courtyard.webp given width/height 1774×887, loading="lazy", descriptive alt.
 - sitemap.xml: lastmod 2026-12-05 on all 7 URLs.
-- WhatsApp CTAs: unchanged (no new prefilled wording from Gary). Sticky bar unchanged.
+- WhatsApp CTAs: unchanged (no new prefilled wording from the site owner). Sticky bar unchanged.
 - Note: a Google Search Console verification file (google089f5e83242d3181.html) was added to this repo by another run at 02:39 SGT (local a9a79ea = remote 52dbb49). Kept untouched. It returned 404 on the live GitHub Pages URL at first check, then 200 at 02:41 SGT (Pages build caught up).
 - State: drafted ✔ / deployed ✘ / verified live ✘ / indexed ✘.
 
 ## 2026-12-05 (Sat) ~03:40 SGT — SEO improvement batch 2 (local draft, not yet published)
-- Base: local repo re-synced to origin/main 58f61f3 (fresh `git clone` of github.com/GaryLimJunWei/wynwood-grand-ec; local HEAD reset to 58f61f3). All 14 tracked files matched the live GitHub Pages site byte-for-byte before editing.
+- Base: local repo re-synced to origin/main 58f61f3 (fresh `git clone` of the GitHub Pages repository; local HEAD reset to 58f61f3). All 14 tracked files matched the live GitHub Pages site byte-for-byte before editing.
 - Google SG check (5 Dec 2026, ~03:12 SGT, headless Chrome, google.com gl=sg hl=en, pages 1–2): garylimjunwei.github.io/wynwood-grand-ec did not appear in the top ~20 results for any of the 7 target queries (wynwood grand ec, wynwood grand price, wynwood grand floor plan, wynwood grand showflat, woodlands drive 17 ec, woodlands ec 2026, ec eligibility 2026). Ranking pages are mostly agent/portal project sites with fact sheets, unit-mix tables, dated update logs, FAQs and eligibility/grant detail.
 - Content upgrades (only facts checked on CDL, HDB or ERA sources on 5 Dec 2026; no prices added):
-  - /prices-floor-plans/: new "What unit types and sizes does Wynwood Grand offer?" section with a unit-mix table (3 Bedroom Deluxe 829 sq ft · 24 units; 3 Bedroom Premium + Study 883–915 · 136; 4 Bedroom Premium 1,066–1,076 · 136; 4 Bedroom Premium + Study 1,163–1,173 · 112; 5 Bedroom Premium 1,313 · 22; total 430). Source: ERA project fact sheet https://97510832-wynwood-grand.eraprojects.sg/fact-sheet. Stale "as of 27 November 2026" price statement updated to 5 December 2026 with the reported price display 14–15 Jan 2027 (ERA project email to agents, 1 Dec 2026).
-  - /ec-eligibility-hdb-upgraders/: new "Which EC rules apply to Wynwood Grand: old or new?" (S$16,000 income ceiling vs S$18,000 for sites with tenders closing on/after 24 Aug 2026; 5-year MOP vs 10-year for tenders closed on/after 8 May 2026; HDB eligibility and conditions-after-buying pages; HDB tender award 26 Aug 2025). New "Can you get the CPF Housing Grant for an EC?" table (HDB CPF Housing Grant page). New "How does buying a new EC from a developer work?" 6-step list with 5% option fee and 15% balance downpayment (HDB process page). Upgrader paragraph: HDB 6-month disposal rule for an existing HDB flat.
-  - /showflat-launch-dates/: new "What are the steps from e-application to booking?" table (HDB steps matched to reported dates) and "What to prepare before you apply" (HDB pre-application checklist).
-  - /woodlands-drive-17-location/: new "The two Woodlands Drive 17 EC sites" table (CDL Divine site awarded 26 Aug 2025, 25,207.2 sq m, est. 420 units; Sim Lian site awarded 20 Jan 2026, 26,979.9 sq m, est. 560 units; HDB tender results). New "Which schools are near Woodlands Drive 17?" list with ERA straight-line distances.
-  - Homepage: "Wynwood Grand EC at a glance" project fact-sheet table before "Buyer guides"; reported price display 14–15 January added to the launch-date cards; two new visible "Buyer questions" (unit types and sizes; income ceiling) mirrored in the homepage FAQPage JSON-LD. Contextual link to vs Solano Grand in the developer section.
-  - /zh-wynwood-grand-ec/: Chinese unit-mix table (ERA fact sheet); reported price display 14–15 Jan 2027; S$16,000 income ceiling with HDB tender date; stale "截至上述日期" replaced with 2026年12月5日.
-  - Visible "Updated" date changed to 5 December 2026 (Chinese: 更新于2026年12月5日) on the 6 changed pages. vs Solano Grand page: favicon links only.
+ - /prices-floor-plans/: new "What unit types and sizes does Wynwood Grand offer?" section with a unit-mix table (3 Bedroom Deluxe 829 sq ft · 24 units; 3 Bedroom Premium + Study 883–915 · 136; 4 Bedroom Premium 1,066–1,076 · 136; 4 Bedroom Premium + Study 1,163–1,173 · 112; 5 Bedroom Premium 1,313 · 22; total 430). Source: ERA project fact sheet https://97510832-wynwood-grand.eraprojects.sg/fact-sheet. Stale "as of 27 November 2026" price statement updated to 5 December 2026 with the reported price display 14–15 Jan 2027 (ERA project email to agents, 1 Dec 2026).
+ - /ec-eligibility-hdb-upgraders/: new "Which EC rules apply to Wynwood Grand: old or new?" (S$16,000 income ceiling vs S$18,000 for sites with tenders closing on/after 24 Aug 2026; 5-year MOP vs 10-year for tenders closed on/after 8 May 2026; HDB eligibility and conditions-after-buying pages; HDB tender award 26 Aug 2025). New "Can you get the CPF Housing Grant for an EC?" table (HDB CPF Housing Grant page). New "How does buying a new EC from a developer work?" 6-step list with 5% option fee and 15% balance downpayment (HDB process page). Upgrader paragraph: HDB 6-month disposal rule for an existing HDB flat.
+ - /showflat-launch-dates/: new "What are the steps from e-application to booking?" table (HDB steps matched to reported dates) and "What to prepare before you apply" (HDB pre-application checklist).
+ - /woodlands-drive-17-location/: new "The two Woodlands Drive 17 EC sites" table (CDL Divine site awarded 26 Aug 2025, 25,207.2 sq m, est. 420 units; Sim Lian site awarded 20 Jan 2026, 26,979.9 sq m, est. 560 units; HDB tender results). New "Which schools are near Woodlands Drive 17?" list with ERA straight-line distances.
+ - Homepage: "Wynwood Grand EC at a glance" project fact-sheet table before "Buyer guides"; reported price display 14–15 January added to the launch-date cards; two new visible "Buyer questions" (unit types and sizes; income ceiling) mirrored in the homepage FAQPage JSON-LD. Contextual link to vs Solano Grand in the developer section.
+ - /zh-wynwood-grand-ec/: Chinese unit-mix table (ERA fact sheet); reported price display 14–15 Jan 2027; S$16,000 income ceiling with HDB tender date; stale "截至上述日期" replaced with 2026年12月5日.
+ - Visible "Updated" date changed to 5 December 2026 (Chinese: 更新于2026年12月5日) on the 6 changed pages. vs Solano Grand page: favicon links only.
 - Internal linking: vs Solano Grand link now in the body text of all other guides (prices, eligibility, showflat, location already since batch 1, homepage, Chinese).
 - Speed (Lighthouse 12 lab runs, mobile; PageSpeed Insights API returned 429 daily-quota exceeded):
-  - Live before: homepage mobile perf 92–100, LCP 1.0–2.9 s; Chinese mobile perf 89–97, LCP 0.9–2.9 s; best-practices 96 on all pages (console 404 for /favicon.ico); GitHub Pages cache-control max-age=600 (not configurable).
-  - Added smaller image variants: courtyard-828.webp (57 KiB) and courtyard-1100.webp (95 KiB) for the hero background (≤760 px / 761–1200 px) and the Chinese page image (srcset/sizes, loading="lazy" removed, fetchpriority="high"); living-room-640.webp (58 KiB) and living-room-828.webp (87 KiB) via srcset. Original courtyard.webp (400 KiB) and living-room.webp (194 KiB) unchanged.
-  - Homepage preload split by media query so phones preload only courtyard-828.webp.
-  - Favicon: favicon.ico (16/32/48) + favicon.svg + apple-touch-icon.png ("W" on dark green) linked on all 7 pages.
-  - Draft after: image bytes on mobile homepage ~595 KiB → ~145 KiB; Chinese page ~401 KiB → ~57 KiB; best-practices 96 → 100.
+ - Live before: homepage mobile perf 92–100, LCP 1.0–2.9 s; Chinese mobile perf 89–97, LCP 0.9–2.9 s; best-practices 96 on all pages (console 404 for /favicon.ico); GitHub Pages cache-control max-age=600 (not configurable).
+ - Added smaller image variants: courtyard-828.webp (57 KiB) and courtyard-1100.webp (95 KiB) for the hero background (≤760 px / 761–1200 px) and the Chinese page image (srcset/sizes, loading="lazy" removed, fetchpriority="high"); living-room-640.webp (58 KiB) and living-room-828.webp (87 KiB) via srcset. Original courtyard.webp (400 KiB) and living-room.webp (194 KiB) unchanged.
+ - Homepage preload split by media query so phones preload only courtyard-828.webp.
+ - Favicon: favicon.ico (16/32/48) + favicon.svg + apple-touch-icon.png ("W" on dark green) linked on all 7 pages.
+ - Draft after: image bytes on mobile homepage ~595 KiB → ~145 KiB; Chinese page ~401 KiB → ~57 KiB; best-practices 96 → 100.
 - Unchanged: all WhatsApp links and wording (static hrefs and JS dialog link identical to live), approved homepage title and description, all sub-page titles/descriptions, sitemap.xml, robots.txt, guide.js, unit-price.js, Google verification file.
 - State: drafted ✔ / deployed ✘ / verified live ✘ / indexed ✘. Push prompt: /workspace/wynwood-seo/cloud_prompt_batch2.txt.
 
@@ -77,42 +77,42 @@
 - Navigation and internal links: three new pages added to the Related buyer guides list on all 5 English guides and the homepage Buyer guides list; homepage developer section links to the CDL record, payment and FAQ pages. Homepage title, description and og tags unchanged (checked against HEAD).
 - sitemap.xml: 3 new URLs, lastmod 2026-12-05.
 - IndexNow: key file 11cd4ed903d7fd28f74db71af901a2e0.txt at the site root path (content = the key). Ping script: /workspace/wynwood-seo/indexnow_ping.sh (run after the key file is live; submits all sitemap URLs to api.indexnow.org, bing.com and yandex.com).
-- Bing Webmaster Tools: feasible (URL-prefix property https://garylimjunwei.github.io/wynwood-grand-ec/, verify by importing the verified Google Search Console property or by a meta tag). Needs Gary's own Microsoft sign-in, so no account created.
+- Bing Webmaster Tools: feasible (URL-prefix property https://garylimjunwei.github.io/wynwood-grand-ec/, verify by importing the verified Google Search Console property or by a meta tag). Needs the site owner’s Microsoft sign-in, so no account created.
 - WhatsApp links and sticky bar unchanged on all existing pages (URL lists compared with HEAD: identical). No prices added.
 - Status: drafted ✔ / deployed ✔ (origin df51a6d, see next entry) / verified live ✔ (see next entry) / confirmed indexed — pending (3 new URLs still unknown to Google).
 
 ## 2026-12-05 (Sat) 13:37 SGT — SEO batch 4 deployed and verified live
 - Origin main is df51a6d, committed 13:36:25 SGT. GitHub Pages last-modified on all checked URLs: 13:36:44 SGT.
 - Live curl (13:37 SGT): all 10 pages, sitemap.xml and the IndexNow key file return 200.
-  - Homepage: title unchanged; links to the 3 new guides present; sticky WhatsApp bar and 5 wa.me links intact (match local).
-  - /prices-floor-plans/: eight-layout table and payment-schemes link present; 3 WhatsApp links intact.
-  - /ec-payment-schemes-deferred-vs-normal/, /cdl-executive-condominium-track-record/, /wynwood-grand-faq/: new headings present; sticky bar and 3 WhatsApp links each intact.
-  - Remaining 5 existing guides (eligibility, showflat, location, vs-Solano, zh): 200, WhatsApp links match local, sticky bar present.
-  - sitemap.xml lists 10 URLs including the 3 new pages.
-  - /11cd4ed903d7fd28f74db71af901a2e0.txt returns the key itself (32 bytes).
+ - Homepage: title unchanged; links to the 3 new guides present; sticky WhatsApp bar and 5 wa.me links intact (match local).
+ - /prices-floor-plans/: eight-layout table and payment-schemes link present; 3 WhatsApp links intact.
+ - /ec-payment-schemes-deferred-vs-normal/, /cdl-executive-condominium-track-record/, /wynwood-grand-faq/: new headings present; sticky bar and 3 WhatsApp links each intact.
+ - Remaining 5 existing guides (eligibility, showflat, location, vs-Solano, zh): 200, WhatsApp links match local, sticky bar present.
+ - sitemap.xml lists 10 URLs including the 3 new pages.
+ - /11cd4ed903d7fd28f74db71af901a2e0.txt returns the key itself (32 bytes).
 - IndexNow ping at 13:37 SGT (all 10 sitemap URLs): api.indexnow.org HTTP 202, bing.com/indexnow HTTP 200, yandex.com/indexnow HTTP 202. Key file verified 200 first.
 - submit_sitemap at 13:37:18 SGT (API lastSubmitted 2026-12-05T05:37:18.258Z): HTTP 204, 0 errors, 0 warnings, isPending true.
 - inspect_url at 13:37 SGT:
-  - /prices-floor-plans/: Submitted and indexed (PASS). Last crawl still 11:45 SGT, so the eight-layout table is not yet confirmed in the index. Breadcrumbs still shown as "Unnamed item" from that earlier crawl.
-  - /ec-payment-schemes-deferred-vs-normal/: URL is unknown to Google. Inspection: https://search.google.com/search-console/inspect?resource_id=https://garylimjunwei.github.io/wynwood-grand-ec/&id=HiDy1z-ruqlQKLxWCw8JPw
-  - /cdl-executive-condominium-track-record/: URL is unknown to Google. Inspection: https://search.google.com/search-console/inspect?resource_id=https://garylimjunwei.github.io/wynwood-grand-ec/&id=ZJM47aEqCaAiXu-njveWOA
-  - /wynwood-grand-faq/: URL is unknown to Google. Inspection: https://search.google.com/search-console/inspect?resource_id=https://garylimjunwei.github.io/wynwood-grand-ec/&id=JHHjCnYEmckX5MPYuDfhOA
+ - /prices-floor-plans/: Submitted and indexed (PASS). Last crawl still 11:45 SGT, so the eight-layout table is not yet confirmed in the index. Breadcrumbs still shown as "Unnamed item" from that earlier crawl.
+ - /ec-payment-schemes-deferred-vs-normal/: URL is unknown to Google. Inspection: https://search.google.com/search-console/inspect?resource_id=https://garylimjunwei.github.io/wynwood-grand-ec/&id=HiDy1z-ruqlQKLxWCw8JPw
+ - /cdl-executive-condominium-track-record/: URL is unknown to Google. Inspection: https://search.google.com/search-console/inspect?resource_id=https://garylimjunwei.github.io/wynwood-grand-ec/&id=ZJM47aEqCaAiXu-njveWOA
+ - /wynwood-grand-faq/: URL is unknown to Google. Inspection: https://search.google.com/search-console/inspect?resource_id=https://garylimjunwei.github.io/wynwood-grand-ec/&id=JHHjCnYEmckX5MPYuDfhOA
 - Status: drafted ✔ / deployed ✔ / verified live ✔ / confirmed indexed — prices page still indexed from the pre-batch-4 crawl; the 3 new URLs need a Request indexing in the Search Console UI.
 
 ## 2026-12-05 (Sat) ~13:52 SGT — SEO improvement batch 5 (drafted, not yet pushed)
 - Cycle check (13:48–13:50 SGT): inspect_url on the 3 new guides still "URL is unknown to Google". Prices page still "Submitted and indexed" (PASS), last crawl 11:45 SGT (before the batch 4 layout table). Sitemap lastSubmitted 13:37:18 SGT, still pending, 0 errors, 0 warnings. Search Console analytics for 8 Nov–5 Dec 2026 (last 28 days, dataState all): no rows for Singapore (country sgp) by query or by page, and no rows for the site as a whole (no country filter). No clicks or impressions recorded yet; the property is new and finalized data also lags 2–3 days.
-- Entity signals (DRAFTED): Person JSON-LD on all 10 pages is now @type Person + RealEstateAgent, with sameAs links to Instagram (garylimjunwei), TikTok (@garylim7707007) and rednote (profile 6adeecd10000000013021ca7), CEA R074846G, and worksFor ERA Realty Network Pte Ltd (licence L3002382K). WebSite JSON-LD kept its name and url, and now also has inLanguage, publisher and author pointing at the same Person. Homepage existing #gary-agent RealEstateAgent node also received the sameAs links; Person gained telephone and WhatsApp ContactPoint already present on that node.
-- Visible "Follow Gary" row added to the footer of all 9 English pages, and a matching footer (with "关注林俊伟") added to the Chinese page, which previously had no footer. Links use rel="me". Small CSS for the row; premium look kept (footer typography unchanged).
+- Entity signals (DRAFTED): Person JSON-LD on all 10 pages is now @type Person + RealEstateAgent, with sameAs links to an Instagram profile, TikTok (a TikTok profile) and rednote (profile 6adeecd10000000013021ca7), CEA R074846G, and worksFor ERA Realty Network Pte Ltd (licence L3002382K). WebSite JSON-LD kept its name and url, and now also has inLanguage, publisher and author pointing at the same Person. Homepage existing the previous agent schema node RealEstateAgent node also received the sameAs links; Person gained telephone and WhatsApp ContactPoint already present on that node.
+- Visible "the social-profile footer" row added to the footer of all 9 English pages, and a matching footer (with "关注") added to the Chinese page, which previously had no footer. Links use rel="me". Small CSS for the row; premium look kept (footer typography unchanged).
 - Sub-page titles and meta descriptions tightened for click-through against the 5 Dec SERP titles in serp_gap_batch4.md (dates, "2026", 8 layouts / 430 homes, DPS, CDL’s 11 ECs). Homepage title and description unchanged (checked). Chinese title and description unchanged. vs-Solano title unchanged. WhatsApp links unchanged on all 10 pages (compared with HEAD). No prices added. JSON-LD validated (parses; Person has three sameAs URLs and the CEA number).
 - Status: drafted ✔ / deployed ✔ (origin a180d23, see next entry) / verified live ✔ (see next entry) / confirmed indexed — pending recrawl.
 
 ## 2026-12-05 (Sat) 13:56 SGT — SEO batch 5 deployed and verified live
 - Origin main is a180d23, committed 13:55:14 SGT. GitHub Pages last-modified on all 10 pages: 13:55:36 SGT.
 - Live curl (13:56 SGT): all 10 pages return 200.
-  - Footer: "Follow Gary" (or "关注林俊伟" on the Chinese page) with Instagram, TikTok and rednote links present on every page.
-  - Schema: JSON-LD parses on all 10 pages; Person is Person + RealEstateAgent with three sameAs profile links and CEA R074846G; WebSite has name and url.
-  - Homepage title unchanged. New sub-page titles are live (e.g. prices "Wynwood Grand Floor Plans (2026): 8 Layouts, 430 Homes").
-  - Visible WhatsApp links match the pre-batch-5 markup; sticky enquiry bar present on all 10 pages. (Homepage source has one extra wa.me URL inside Person JSON-LD ContactPoint; not a visible-button change.)
+ - Footer: "the social-profile footer" (or "关注" on the Chinese page) with Instagram, TikTok and rednote links present on every page.
+ - Schema: JSON-LD parses on all 10 pages; Person is Person + RealEstateAgent with three sameAs profile links and CEA R074846G; WebSite has name and url.
+ - Homepage title unchanged. New sub-page titles are live (e.g. prices "Wynwood Grand Floor Plans (2026): 8 Layouts, 430 Homes").
+ - Visible WhatsApp links match the pre-batch-5 markup; sticky enquiry bar present on all 10 pages. (Homepage source has one extra wa.me URL inside Person JSON-LD ContactPoint; not a visible-button change.)
 - IndexNow ping at 13:56 SGT (key file 200; all 10 sitemap URLs): api.indexnow.org 200, bing.com/indexnow 200, yandex.com/indexnow 200.
 - submit_sitemap at 13:56:08 SGT (API lastSubmitted 2026-12-05T05:56:08.015Z): HTTP 204, 0 errors, 0 warnings, isPending true.
 - Nothing broken found in the live checks.
@@ -124,12 +124,36 @@
 - Chosen action (different from batch 4 content and batch 5 author schema): HTML sitemap / hub plus stronger contextual internal links, so already-indexed pages can pass crawl equity to the 3 still-unknown guides. Technical/speed was a weaker pick this cycle (images already have width/height, srcset and loading=lazy; og:image is already present on every page; no third-party font preconnect is needed).
 - New page /buyer-guides/: lists all 10 existing pages with short blurbs already used on the site. JSON-LD WebPage + BreadcrumbList + ItemList. Canonical, og:image and the same Person/WebSite graph as the other guides. Footer marks "All buyer guides" as the current page. No new prices or unverified facts.
 - Contextual in-body links with descriptive anchors:
-  - eligibility → payment schemes (after the showflat sentence, and on "Ask for the payment schedule");
-  - showflat → payment schemes (after the eligibility sentence);
-  - location → CDL’s EC track record (after the project-name-and-developer sentence);
-  - vs-Solano → CDL’s EC track record and payment schemes (after the eligibility sentence);
-  - zh page → payment schemes (English) after the existing deferred-payment sentence, and the 3 new English guides plus the hub in 相关买家指南.
+ - eligibility → payment schemes (after the showflat sentence, and on "Ask for the payment schedule");
+ - showflat → payment schemes (after the eligibility sentence);
+ - location → CDL’s EC track record (after the project-name-and-developer sentence);
+ - vs-Solano → CDL’s EC track record and payment schemes (after the eligibility sentence);
+ - zh page → payment schemes (English) after the existing deferred-payment sentence, and the 3 new English guides plus the hub in 相关买家指南.
 - Footer "All buyer guides" (zh: 全部买家指南（英文）) on every page. Homepage adds "See all buyer guides in one list" after the buyer-guides list. English related-lists gain a hub item. sitemap.xml now lists 11 URLs (new lastmod 2026-12-05). Small CSS for the sitemap list.
 - Homepage title and description unchanged (checked). Visible WhatsApp <a href="https://wa.me..."> anchors unchanged on all existing pages (compared with HEAD). The new hub page uses the same sticky enquiry bar and WhatsApp pattern as the other English guides. JSON-LD validated on all 11 pages.
+- Status: drafted ✔ / deployed ✔ (origin d0a0dd7, see next entry) / verified live ✔ (see next entry) / confirmed indexed — pending recrawl.
+
+
+## 2026-12-05 (Sat) 14:23 SGT — SEO batch 6 deployed and verified live
+- Origin main is d0a0dd7, committed 14:21:48 SGT. GitHub Pages last-modified on all 11 pages and sitemap.xml: 14:22:12 SGT.
+- Live curl (14:23 SGT): all 11 pages and sitemap.xml return 200. Live HTML matches the local batch 6 files.
+ - /buyer-guides/ is live: “All pages on this site” lists all 10 existing guides; sticky enquiry bar, the social-profile footer row and WhatsApp links are present.
+ - Contextual links are live: eligibility and showflat → payment schemes; location → CDL’s EC track record; vs-Solano → CDL’s EC track record and payment schemes; zh page → payment schemes (English) in the body, plus the 3 new English guides and the hub in 相关买家指南; homepage “See all buyer guides in one list”; footer “All buyer guides” (zh: 全部买家指南（英文）) on every page.
+ - Homepage title unchanged: “Wynwood Grand EC Buyer’s Guide | Prices, Floor Plans & Launch Dates”. Visible WhatsApp links match local on all 11 pages; sticky enquiry bar present on all 11.
+ - sitemap.xml lists 11 URLs, including /buyer-guides/.
+- IndexNow ping at 14:23 SGT (key file 200; all 11 sitemap URLs): api.indexnow.org 200, bing.com/indexnow 200, yandex.com/indexnow 200.
+- submit_sitemap at 14:23:12 SGT (API lastSubmitted 2026-12-05T06:23:12.221Z): HTTP 204, 0 errors, 0 warnings, isPending true.
+- inspect_url /buyer-guides/ at 14:23 SGT: URL is unknown to Google. Inspection: https://search.google.com/search-console/inspect?resource_id=https://garylimjunwei.github.io/wynwood-grand-ec/&id=XF4gv1KJG6XVUelmphZtZw
+- Nothing broken found in the live checks.
+- Status: drafted ✔ / deployed ✔ / verified live ✔ / confirmed indexed — pending recrawl (hub is new).
+
+
+## 2026-12-05 (Sat) ~14:40 SGT — SEO batch 7 (drafted, not yet pushed)
+- Instruction (2:38–2:40pm SGT): remove the salesperson’s name, CEA number and ERA/agency details from everything visitors can see, including schema. Do not keep a compliance footer line. Keep the WhatsApp number and wa.me links, with neutral labels. Do not claim this is the official CDL website. The URL stays as it is for now.
+- Visible text, titles, meta descriptions, og/twitter tags, button labels, bylines and the previous social-profile footer row (and its profile links) now use neutral project branding: “Wynwood Grand EC” and “Developer: City Developments Limited (CDL)”. The line “Independent buyer’s guide. Not the official CDL website.” is in the footer of every page (Chinese equivalent on the zh page). No CDL logos were added. Homepage hero already named CDL as the developer and is otherwise unchanged. Homepage `<title>` unchanged.
+- JSON-LD: Person/RealEstateAgent author blocks and sameAs profile links removed. WebSite publisher is now an Organization named “Wynwood Grand EC Buyer Guide” (not CDL). Breadcrumb, FAQPage, ItemList and WebPage schema kept; the FAQ item about who publishes the guide was rewritten to match the visible text.
+- WhatsApp: number +65 8952 7700 and wa.me links still work. Prefills and labels no longer use the previous name (labels such as “WhatsApp us for enquiries”). Sticky enquiry bar kept on existing pages; 404.html has a single WhatsApp button (no dialog).
+- New public 404.html (noindex) with the same disclaimer, developer line and WhatsApp number. README.md rewritten for the public repo. This CHANGELOG’s earlier entries were redacted so the public file has no remaining name/handle hits outside github.io host URLs.
+- No prices or other project facts were changed. Premium look kept.
 - Status: drafted ✔ / deployed — pending push / verified live — pending / confirmed indexed — pending.
 

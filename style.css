@@ -60,12 +60,11 @@ table.data-table tfoot th,table.data-table tfoot td{border-top:2px solid #bba98a
 
 .guide-article ul.checklist{list-style:none;padding:0;margin:10px 0;max-width:68ch}.guide-article ul.checklist li{border-top:1px solid var(--line);padding:10px 0 10px 30px;position:relative}.guide-article ul.checklist li::before{content:"\2713";position:absolute;left:4px;top:10px;color:var(--brass)}.guide-article h3{font-size:clamp(20px,2.2vw,26px);line-height:1.2;margin:26px 0 10px}
 
-.follow-gary{margin:2px 0 0;font-size:12px;letter-spacing:.02em;color:var(--ink)}
-.follow-gary a{color:inherit;text-decoration:underline;text-underline-offset:3px;text-decoration-color:var(--brass, #9d7845)}
-.follow-gary a:hover{color:var(--brass, #9d7845)}
 
 .sitemap-list{list-style:none;padding:0;margin:12px 0 24px;max-width:68ch}
 .sitemap-list li{border-top:1px solid var(--line);padding:14px 0 10px}
 .sitemap-list a{font-weight:600}
 .sitemap-list p{margin:6px 0 0;max-width:68ch}
 footer .all-guides,footer a.all-guides{font-size:12px}
+footer .disclaimer,footer .developer{font-size:12px;max-width:42ch}
+footer .developer{letter-spacing:.01em}
