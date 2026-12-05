@@ -67,3 +67,16 @@
 - sitemap.xml: lastmod kept at 2026-12-05 for all 7 URLs (all content changed today); added xhtml:link hreflang alternates (en-SG, zh-Hans-SG, x-default) on the homepage and zh entries.
 - style.css: small additions for the checklist list and h3 headings (premium look unchanged). WhatsApp links and sticky bar untouched (URL lists compared against HEAD: identical). Homepage not modified.
 - Status: drafted ✔ / deployed — see next entry once verified / verified live — pending / confirmed indexed — pending.
+
+## 2026-12-05 (Sat) ~13:35 SGT — SEO improvement batch 4 (drafted, not yet pushed)
+- SERP research (Google Singapore, headless Chrome gl=sg, 5 Dec 2026 ~13:10–13:35 SGT; pages 1–2 for 10 queries): see /workspace/wynwood-seo/serp_gap_batch4.md. Our site did not appear on pages 1–2 for any of the 10 queries.
+- New page /ec-payment-schemes-deferred-vs-normal/ (DRAFTED): Deferred vs Normal Payment Scheme, from MND's 8 May 2026 press release and HDB's buying process; whether the May 2026 DPS ban applies to Wynwood Grand (site awarded 26 Aug 2025, so no); buyer checklist; per-S$100,000 arithmetic labelled as not a Wynwood Grand price. FAQPage + BreadcrumbList JSON-LD.
+- New page /cdl-executive-condominium-track-record/ (DRAFTED): 11 CDL ECs with homes and completion year (CDL Property Portfolio, Residential, content as at 19 June 2026), next CDL EC sites, Copen Grand and Lumina Grand lease start / vacant possession / TOP dates (CDL construction page as at 1 Dec 2026) with our time calculations labelled. FAQPage + BreadcrumbList JSON-LD.
+- New page /wynwood-grand-faq/ (DRAFTED): 18 sourced Q&As (including the Google People-also-ask questions: what happens to an EC after 5 years, the EC vs private condo price gap, is an EC public housing, 2026 income ceilings) (launch dates, price list status, income ceiling, MOP, CPF grant, DPS, completion dates with the source differences, two Woodlands Dr 17 sites, developer) plus a dated "what changed" list. FAQPage + BreadcrumbList JSON-LD.
+- /prices-floor-plans/: new "All eight Wynwood Grand layouts compared" table (layout code, bedroom type, sq ft, converted sq m, homes, share of 430) from ERA's project page; link to payment schemes guide.
+- Navigation and internal links: three new pages added to the Related buyer guides list on all 5 English guides and the homepage Buyer guides list; homepage developer section links to the CDL record, payment and FAQ pages. Homepage title, description and og tags unchanged (checked against HEAD).
+- sitemap.xml: 3 new URLs, lastmod 2026-12-05.
+- IndexNow: key file 11cd4ed903d7fd28f74db71af901a2e0.txt at the site root path (content = the key). Ping script: /workspace/wynwood-seo/indexnow_ping.sh (run after the key file is live; submits all sitemap URLs to api.indexnow.org, bing.com and yandex.com).
+- Bing Webmaster Tools: feasible (URL-prefix property https://garylimjunwei.github.io/wynwood-grand-ec/, verify by importing the verified Google Search Console property or by a meta tag). Needs Gary's own Microsoft sign-in, so no account created.
+- WhatsApp links and sticky bar unchanged on all existing pages (URL lists compared with HEAD: identical). No prices added.
+- Status: drafted ✔ / deployed ✘ / verified live ✘ / confirmed indexed ✘.
