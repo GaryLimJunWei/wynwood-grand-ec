@@ -1,7 +1,7 @@
 # Wynwood Grand EC website — SEO change log
 
 ## 2026-12-04 (Fri) ~18:12 SGT — baseline audit + proposed fix (not deployed)
-- Confirmed site: the previous ChatGPT Sites host (Search Console owner the Search Console owner emails + footer CEA R074846G).
+- Confirmed site: the previous ChatGPT Sites host (Search Console owner the Search Console owner emails + footer the CEA registration number).
 - Recorded public baseline in BASELINE.md.
 - Proposed (DRAFTED only): homepage <title>, meta description, og:title, og:description and JSON-LD WebPage name/description reworded from "Wynwood Grand EC by CDL | Developer & Sales Enquiries" to "Wynwood Grand EC Buyer’s Guide | Prices, Floor Plans & Launch Dates". Patch: proposed-fix-homepage-title-meta.diff; full patched copy: proposed_index_patched.html.
 - State: drafted ✔ / deployed ✘ / verified live ✘ / indexed ✘. No source repo or deploy access found (site hosted on chatgpt.site; the site owner’s laptop offline).
@@ -31,7 +31,7 @@
  - /wynwood-grand-vs-solano-grand/: title unchanged (already query-matched); description lightly rewritten.
  - Homepage and Chinese page titles unchanged.
 - Content freshness (/showflat-launch-dates/): added the reported price display on 14–15 January 2027 (source: ERA project marketing email to agents, 1 Dec 2026) in the launch paragraph, plus a 3-step reported timeline (e-application 11–27 Dec 2026 · price display 14–15 Jan 2027 · booking 16 Jan 2027) with "Dates subject to developer confirmation."
-- Structured data: the Person schema node enriched with , CEA R074846G and ERA on all pages; homepage adds RealEstateAgent node (name, CEA R074846G, ERA, +65 8952 7700, wa.me/6589527700) and FAQPage built from the 3 visible "Buyer questions"; Chinese page converted to @graph with BreadcrumbList.
+- Structured data: the Person schema node enriched with , the CEA registration number and ERA on all pages; homepage adds RealEstateAgent node (name, the CEA registration number, ERA, +65 8952 7700, wa.me/6589527700) and FAQPage built from the 3 visible "Buyer questions"; Chinese page converted to @graph with BreadcrumbList.
 - Images: homepage living-room.webp width/height corrected to actual 960×1200 (was 1000×1200), alt made more descriptive; Chinese page courtyard.webp given width/height 1774×887, loading="lazy", descriptive alt.
 - sitemap.xml: lastmod 2026-12-05 on all 7 URLs.
 - WhatsApp CTAs: unchanged (no new prefilled wording from the site owner). Sticky bar unchanged.
@@ -101,7 +101,7 @@
 
 ## 2026-12-05 (Sat) ~13:52 SGT — SEO improvement batch 5 (drafted, not yet pushed)
 - Cycle check (13:48–13:50 SGT): inspect_url on the 3 new guides still "URL is unknown to Google". Prices page still "Submitted and indexed" (PASS), last crawl 11:45 SGT (before the batch 4 layout table). Sitemap lastSubmitted 13:37:18 SGT, still pending, 0 errors, 0 warnings. Search Console analytics for 8 Nov–5 Dec 2026 (last 28 days, dataState all): no rows for Singapore (country sgp) by query or by page, and no rows for the site as a whole (no country filter). No clicks or impressions recorded yet; the property is new and finalized data also lags 2–3 days.
-- Entity signals (DRAFTED): Person JSON-LD on all 10 pages is now @type Person + RealEstateAgent, with sameAs links to an Instagram profile, TikTok (a TikTok profile) and rednote (profile 6adeecd10000000013021ca7), CEA R074846G, and worksFor ERA Realty Network Pte Ltd (licence L3002382K). WebSite JSON-LD kept its name and url, and now also has inLanguage, publisher and author pointing at the same Person. Homepage existing the previous agent schema node RealEstateAgent node also received the sameAs links; Person gained telephone and WhatsApp ContactPoint already present on that node.
+- Entity signals (DRAFTED): Person JSON-LD on all 10 pages is now @type Person + RealEstateAgent, with sameAs links to an Instagram profile, TikTok (a TikTok profile) and rednote (profile 6adeecd10000000013021ca7), the CEA registration number, and worksFor ERA Realty Network Pte Ltd (licence L3002382K). WebSite JSON-LD kept its name and url, and now also has inLanguage, publisher and author pointing at the same Person. Homepage existing the previous agent schema node RealEstateAgent node also received the sameAs links; Person gained telephone and WhatsApp ContactPoint already present on that node.
 - Visible "the social-profile footer" row added to the footer of all 9 English pages, and a matching footer (with "关注") added to the Chinese page, which previously had no footer. Links use rel="me". Small CSS for the row; premium look kept (footer typography unchanged).
 - Sub-page titles and meta descriptions tightened for click-through against the 5 Dec SERP titles in serp_gap_batch4.md (dates, "2026", 8 layouts / 430 homes, DPS, CDL’s 11 ECs). Homepage title and description unchanged (checked). Chinese title and description unchanged. vs-Solano title unchanged. WhatsApp links unchanged on all 10 pages (compared with HEAD). No prices added. JSON-LD validated (parses; Person has three sameAs URLs and the CEA number).
 - Status: drafted ✔ / deployed ✔ (origin a180d23, see next entry) / verified live ✔ (see next entry) / confirmed indexed — pending recrawl.
@@ -110,7 +110,7 @@
 - Origin main is a180d23, committed 13:55:14 SGT. GitHub Pages last-modified on all 10 pages: 13:55:36 SGT.
 - Live curl (13:56 SGT): all 10 pages return 200.
  - Footer: "the social-profile footer" (or "关注" on the Chinese page) with Instagram, TikTok and rednote links present on every page.
- - Schema: JSON-LD parses on all 10 pages; Person is Person + RealEstateAgent with three sameAs profile links and CEA R074846G; WebSite has name and url.
+ - Schema: JSON-LD parses on all 10 pages; Person is Person + RealEstateAgent with three sameAs profile links and the CEA registration number; WebSite has name and url.
  - Homepage title unchanged. New sub-page titles are live (e.g. prices "Wynwood Grand Floor Plans (2026): 8 Layouts, 430 Homes").
  - Visible WhatsApp links match the pre-batch-5 markup; sticky enquiry bar present on all 10 pages. (Homepage source has one extra wa.me URL inside Person JSON-LD ContactPoint; not a visible-button change.)
 - IndexNow ping at 13:56 SGT (key file 200; all 10 sitemap URLs): api.indexnow.org 200, bing.com/indexnow 200, yandex.com/indexnow 200.
@@ -155,5 +155,28 @@
 - WhatsApp: number +65 8952 7700 and wa.me links still work. Prefills and labels no longer use the previous name (labels such as “WhatsApp us for enquiries”). Sticky enquiry bar kept on existing pages; 404.html has a single WhatsApp button (no dialog).
 - New public 404.html (noindex) with the same disclaimer, developer line and WhatsApp number. README.md rewritten for the public repo. This CHANGELOG’s earlier entries were redacted so the public file has no remaining name/handle hits outside github.io host URLs.
 - No prices or other project facts were changed. Premium look kept.
+- Status: drafted ✔ / deployed ✔ (origin 2d9b3a2, see next entry) / verified live ✔ (see next entry) / confirmed indexed — pending recrawl.
+
+
+## 2026-12-05 (Sat) 14:47 SGT — SEO batch 7 deployed and verified live
+- Origin main is 2d9b3a2, committed 14:46:13 SGT. GitHub Pages last-modified on all 11 pages, 404.html and sitemap.xml: 14:46:35 SGT.
+- Live curl (14:47 SGT): all 11 pages, /404.html and sitemap.xml return 200. Live homepage HTML matches the local batch 7 file. Homepage title unchanged.
+  - /404.html returns 200. A missing path returns HTTP 404 with the custom 404 body (“Page not found”, the disclaimer, the CDL developer line, and a WhatsApp button).
+  - Footer on every checked page includes “Developer: City Developments Limited (CDL)” (zh: 发展商：城市发展集团（CDL）) and “Independent buyer’s guide. Not the official CDL website.” (Chinese equivalent on the zh page). The previous social-profile footer row is gone.
+  - After masking github.io host URLs: the salesperson’s name, Chinese name, CEA registration number and agency legal name are not in the live HTML. The only “Lim” substring is inside “City Developments Limited”. “ERA” remains only as source citations (project fact sheet, project email to agents, location page, eraprojects.sg links) — not as agency branding.
+  - Visible WhatsApp links still use +65 8952 7700; sticky enquiry bar is present on all 11 pages and on 404.html. Labels are the neutral “WhatsApp us for enquiries” wording.
+  - sitemap.xml still lists 11 URLs (404 is noindex and is not in the sitemap).
+- IndexNow ping at 14:47 SGT (key file 200; all 11 sitemap URLs): api.indexnow.org 200, bing.com/indexnow 200, yandex.com/indexnow 200.
+- submit_sitemap at 14:47:18 SGT (API lastSubmitted 2026-12-05T06:47:18.860Z): HTTP 204, 0 errors, 0 warnings, isPending true.
+- Nothing broken found in the live checks.
+- Status: drafted ✔ / deployed ✔ / verified live ✔ / confirmed indexed — pending recrawl.
+
+
+## 2026-12-05 (Sat) ~14:56 SGT — SEO batch 8 (drafted, not yet pushed)
+- Cycle check (14:51–14:54 SGT): the 3 batch 4 pages are now Submitted and indexed (PASS). Last crawls: payment schemes 14:27:16 SGT, FAQ 14:31:39 SGT, CDL track record 14:32:09 SGT (all after the 2:24pm Request indexing, and all before the 14:47 SGT debrand). Breadcrumbs rich results PASS, with named items. Canonicals match. /buyer-guides/ is still “URL is unknown to Google”. Sitemap lastSubmitted 14:47:18 SGT, still pending, 0 errors, 0 warnings.
+- Search Console analytics for 8 Nov–5 Dec 2026 (last 28 days, dataState all): no rows for Singapore (country sgp) by query or by page. Site-wide total (no country filter) returned 0 clicks and 0 impressions. Too early to tell on rankings; finalized data also lags 2–3 days.
+- Long-tail SERP spot check (Google, gl=sg, hl=en, pws=0, 14:52–14:54 SGT): the site is not in the first-page organic results for “wynwood grand deferred payment scheme”, “wynwood grand ec faq”, “cdl executive condominium track record” or “wynwood grand ec eligibility”. Competitors occupy those results (for example wynwoodgrands.com.sg, mychoicehomez.com, homy.sg). Two further queries (“wynwood grand ec balloting”, “wynwood grand application process”) returned no usable result list in this check (thin/empty dumps).
+- Chosen action (different from batches 4–7): a new question page at /wynwood-grand-ec-application-process/ targeting the application-process / balloting gap. Facts are limited to HDB’s six-step “Process for Buying an Executive Condominium” (checked 5 December 2026), the reported e-application / price-display / booking dates already cited from agent marketing and ERA’s 1 December 2026 project email, and CDL’s Q1 2027 launch target. The page states clearly that HDB leaves balloting vs walk-in selection to the developer, and that a ballot method or ballot date has not been published on the CDL or HDB pages cited. No new prices. FAQPage plus WebPage, BreadcrumbList and the existing WebSite publisher Organization (“Wynwood Grand EC Buyer Guide”, not CDL). No Person/author schema and no social links.
+- Wired into sitemap.xml (now 12 URLs), the /buyer-guides/ hub, the homepage buyer-guides list, English related-lists, the Chinese related list, and contextual links from the showflat guide and the FAQ dates answer. Footer disclaimer and CDL developer line match the rest of the site. WhatsApp number remains +65 8952 7700, with a neutral prefill and “WhatsApp us for enquiries” labels. Homepage title unchanged.
 - Status: drafted ✔ / deployed — pending push / verified live — pending / confirmed indexed — pending.
 
