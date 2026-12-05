@@ -59,3 +59,7 @@ table.data-table tfoot th,table.data-table tfoot td{border-top:2px solid #bba98a
 .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 
 .guide-article ul.checklist{list-style:none;padding:0;margin:10px 0;max-width:68ch}.guide-article ul.checklist li{border-top:1px solid var(--line);padding:10px 0 10px 30px;position:relative}.guide-article ul.checklist li::before{content:"\2713";position:absolute;left:4px;top:10px;color:var(--brass)}.guide-article h3{font-size:clamp(20px,2.2vw,26px);line-height:1.2;margin:26px 0 10px}
+
+.follow-gary{margin:2px 0 0;font-size:12px;letter-spacing:.02em;color:var(--ink)}
+.follow-gary a{color:inherit;text-decoration:underline;text-underline-offset:3px;text-decoration-color:var(--brass, #9d7845)}
+.follow-gary a:hover{color:var(--brass, #9d7845)}

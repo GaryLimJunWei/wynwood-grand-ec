@@ -79,4 +79,29 @@
 - IndexNow: key file 11cd4ed903d7fd28f74db71af901a2e0.txt at the site root path (content = the key). Ping script: /workspace/wynwood-seo/indexnow_ping.sh (run after the key file is live; submits all sitemap URLs to api.indexnow.org, bing.com and yandex.com).
 - Bing Webmaster Tools: feasible (URL-prefix property https://garylimjunwei.github.io/wynwood-grand-ec/, verify by importing the verified Google Search Console property or by a meta tag). Needs Gary's own Microsoft sign-in, so no account created.
 - WhatsApp links and sticky bar unchanged on all existing pages (URL lists compared with HEAD: identical). No prices added.
+- Status: drafted ✔ / deployed ✔ (origin df51a6d, see next entry) / verified live ✔ (see next entry) / confirmed indexed — pending (3 new URLs still unknown to Google).
+
+## 2026-12-05 (Sat) 13:37 SGT — SEO batch 4 deployed and verified live
+- Origin main is df51a6d, committed 13:36:25 SGT. GitHub Pages last-modified on all checked URLs: 13:36:44 SGT.
+- Live curl (13:37 SGT): all 10 pages, sitemap.xml and the IndexNow key file return 200.
+  - Homepage: title unchanged; links to the 3 new guides present; sticky WhatsApp bar and 5 wa.me links intact (match local).
+  - /prices-floor-plans/: eight-layout table and payment-schemes link present; 3 WhatsApp links intact.
+  - /ec-payment-schemes-deferred-vs-normal/, /cdl-executive-condominium-track-record/, /wynwood-grand-faq/: new headings present; sticky bar and 3 WhatsApp links each intact.
+  - Remaining 5 existing guides (eligibility, showflat, location, vs-Solano, zh): 200, WhatsApp links match local, sticky bar present.
+  - sitemap.xml lists 10 URLs including the 3 new pages.
+  - /11cd4ed903d7fd28f74db71af901a2e0.txt returns the key itself (32 bytes).
+- IndexNow ping at 13:37 SGT (all 10 sitemap URLs): api.indexnow.org HTTP 202, bing.com/indexnow HTTP 200, yandex.com/indexnow HTTP 202. Key file verified 200 first.
+- submit_sitemap at 13:37:18 SGT (API lastSubmitted 2026-12-05T05:37:18.258Z): HTTP 204, 0 errors, 0 warnings, isPending true.
+- inspect_url at 13:37 SGT:
+  - /prices-floor-plans/: Submitted and indexed (PASS). Last crawl still 11:45 SGT, so the eight-layout table is not yet confirmed in the index. Breadcrumbs still shown as "Unnamed item" from that earlier crawl.
+  - /ec-payment-schemes-deferred-vs-normal/: URL is unknown to Google. Inspection: https://search.google.com/search-console/inspect?resource_id=https://garylimjunwei.github.io/wynwood-grand-ec/&id=HiDy1z-ruqlQKLxWCw8JPw
+  - /cdl-executive-condominium-track-record/: URL is unknown to Google. Inspection: https://search.google.com/search-console/inspect?resource_id=https://garylimjunwei.github.io/wynwood-grand-ec/&id=ZJM47aEqCaAiXu-njveWOA
+  - /wynwood-grand-faq/: URL is unknown to Google. Inspection: https://search.google.com/search-console/inspect?resource_id=https://garylimjunwei.github.io/wynwood-grand-ec/&id=JHHjCnYEmckX5MPYuDfhOA
+- Status: drafted ✔ / deployed ✔ / verified live ✔ / confirmed indexed — prices page still indexed from the pre-batch-4 crawl; the 3 new URLs need a Request indexing in the Search Console UI.
+
+## 2026-12-05 (Sat) ~13:52 SGT — SEO improvement batch 5 (drafted, not yet pushed)
+- Cycle check (13:48–13:50 SGT): inspect_url on the 3 new guides still "URL is unknown to Google". Prices page still "Submitted and indexed" (PASS), last crawl 11:45 SGT (before the batch 4 layout table). Sitemap lastSubmitted 13:37:18 SGT, still pending, 0 errors, 0 warnings. Search Console analytics for 8 Nov–5 Dec 2026 (last 28 days, dataState all): no rows for Singapore (country sgp) by query or by page, and no rows for the site as a whole (no country filter). No clicks or impressions recorded yet; the property is new and finalized data also lags 2–3 days.
+- Entity signals (DRAFTED): Person JSON-LD on all 10 pages is now @type Person + RealEstateAgent, with sameAs links to Instagram (garylimjunwei), TikTok (@garylim7707007) and rednote (profile 6adeecd10000000013021ca7), CEA R074846G, and worksFor ERA Realty Network Pte Ltd (licence L3002382K). WebSite JSON-LD kept its name and url, and now also has inLanguage, publisher and author pointing at the same Person. Homepage existing #gary-agent RealEstateAgent node also received the sameAs links; Person gained telephone and WhatsApp ContactPoint already present on that node.
+- Visible "Follow Gary" row added to the footer of all 9 English pages, and a matching footer (with "关注林俊伟") added to the Chinese page, which previously had no footer. Links use rel="me". Small CSS for the row; premium look kept (footer typography unchanged).
+- Sub-page titles and meta descriptions tightened for click-through against the 5 Dec SERP titles in serp_gap_batch4.md (dates, "2026", 8 layouts / 430 homes, DPS, CDL’s 11 ECs). Homepage title and description unchanged (checked). Chinese title and description unchanged. vs-Solano title unchanged. WhatsApp links unchanged on all 10 pages (compared with HEAD). No prices added. JSON-LD validated (parses; Person has three sameAs URLs and the CEA number).
 - Status: drafted ✔ / deployed ✘ / verified live ✘ / confirmed indexed ✘.
