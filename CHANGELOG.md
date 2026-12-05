@@ -104,4 +104,32 @@
 - Entity signals (DRAFTED): Person JSON-LD on all 10 pages is now @type Person + RealEstateAgent, with sameAs links to Instagram (garylimjunwei), TikTok (@garylim7707007) and rednote (profile 6adeecd10000000013021ca7), CEA R074846G, and worksFor ERA Realty Network Pte Ltd (licence L3002382K). WebSite JSON-LD kept its name and url, and now also has inLanguage, publisher and author pointing at the same Person. Homepage existing #gary-agent RealEstateAgent node also received the sameAs links; Person gained telephone and WhatsApp ContactPoint already present on that node.
 - Visible "Follow Gary" row added to the footer of all 9 English pages, and a matching footer (with "关注林俊伟") added to the Chinese page, which previously had no footer. Links use rel="me". Small CSS for the row; premium look kept (footer typography unchanged).
 - Sub-page titles and meta descriptions tightened for click-through against the 5 Dec SERP titles in serp_gap_batch4.md (dates, "2026", 8 layouts / 430 homes, DPS, CDL’s 11 ECs). Homepage title and description unchanged (checked). Chinese title and description unchanged. vs-Solano title unchanged. WhatsApp links unchanged on all 10 pages (compared with HEAD). No prices added. JSON-LD validated (parses; Person has three sameAs URLs and the CEA number).
-- Status: drafted ✔ / deployed ✘ / verified live ✘ / confirmed indexed ✘.
+- Status: drafted ✔ / deployed ✔ (origin a180d23, see next entry) / verified live ✔ (see next entry) / confirmed indexed — pending recrawl.
+
+## 2026-12-05 (Sat) 13:56 SGT — SEO batch 5 deployed and verified live
+- Origin main is a180d23, committed 13:55:14 SGT. GitHub Pages last-modified on all 10 pages: 13:55:36 SGT.
+- Live curl (13:56 SGT): all 10 pages return 200.
+  - Footer: "Follow Gary" (or "关注林俊伟" on the Chinese page) with Instagram, TikTok and rednote links present on every page.
+  - Schema: JSON-LD parses on all 10 pages; Person is Person + RealEstateAgent with three sameAs profile links and CEA R074846G; WebSite has name and url.
+  - Homepage title unchanged. New sub-page titles are live (e.g. prices "Wynwood Grand Floor Plans (2026): 8 Layouts, 430 Homes").
+  - Visible WhatsApp links match the pre-batch-5 markup; sticky enquiry bar present on all 10 pages. (Homepage source has one extra wa.me URL inside Person JSON-LD ContactPoint; not a visible-button change.)
+- IndexNow ping at 13:56 SGT (key file 200; all 10 sitemap URLs): api.indexnow.org 200, bing.com/indexnow 200, yandex.com/indexnow 200.
+- submit_sitemap at 13:56:08 SGT (API lastSubmitted 2026-12-05T05:56:08.015Z): HTTP 204, 0 errors, 0 warnings, isPending true.
+- Nothing broken found in the live checks.
+- Status: drafted ✔ / deployed ✔ / verified live ✔ / confirmed indexed — pending recrawl.
+
+## 2026-12-05 (Sat) ~14:20 SGT — SEO improvement batch 6 (drafted, not yet pushed)
+- Cycle check (14:16–14:17 SGT): inspect_url on the 3 batch 4 pages still "URL is unknown to Google". Homepage still "Submitted and indexed" (PASS), last crawl 2026-12-04T19:01:14Z (5 Dec 03:01 SGT), which is before batches 2–5. Sitemap lastSubmitted 13:56:08 SGT, still pending, 0 errors, 0 warnings. Search Console analytics for 8 Nov–5 Dec 2026 (last 28 days, dataState all): no rows for Singapore (country sgp) by query or by page, and no rows for the site as a whole (no country filter). No clicks or impressions recorded yet; the property is new and finalized data also lags 2–3 days.
+- Long-tail SERP spot check (Google, gl=sg, hl=en, pws=0, 14:16 SGT): the site is not in the organic results for "wynwood grand ec eligibility", "wynwood grand deferred payment scheme", "wynwood grand ec faq", or "cdl executive condominium track record".
+- Chosen action (different from batch 4 content and batch 5 author schema): HTML sitemap / hub plus stronger contextual internal links, so already-indexed pages can pass crawl equity to the 3 still-unknown guides. Technical/speed was a weaker pick this cycle (images already have width/height, srcset and loading=lazy; og:image is already present on every page; no third-party font preconnect is needed).
+- New page /buyer-guides/: lists all 10 existing pages with short blurbs already used on the site. JSON-LD WebPage + BreadcrumbList + ItemList. Canonical, og:image and the same Person/WebSite graph as the other guides. Footer marks "All buyer guides" as the current page. No new prices or unverified facts.
+- Contextual in-body links with descriptive anchors:
+  - eligibility → payment schemes (after the showflat sentence, and on "Ask for the payment schedule");
+  - showflat → payment schemes (after the eligibility sentence);
+  - location → CDL’s EC track record (after the project-name-and-developer sentence);
+  - vs-Solano → CDL’s EC track record and payment schemes (after the eligibility sentence);
+  - zh page → payment schemes (English) after the existing deferred-payment sentence, and the 3 new English guides plus the hub in 相关买家指南.
+- Footer "All buyer guides" (zh: 全部买家指南（英文）) on every page. Homepage adds "See all buyer guides in one list" after the buyer-guides list. English related-lists gain a hub item. sitemap.xml now lists 11 URLs (new lastmod 2026-12-05). Small CSS for the sitemap list.
+- Homepage title and description unchanged (checked). Visible WhatsApp <a href="https://wa.me..."> anchors unchanged on all existing pages (compared with HEAD). The new hub page uses the same sticky enquiry bar and WhatsApp pattern as the other English guides. JSON-LD validated on all 11 pages.
+- Status: drafted ✔ / deployed — pending push / verified live — pending / confirmed indexed — pending.
+
