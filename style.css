@@ -57,3 +57,5 @@ table.data-table tfoot th,table.data-table tfoot td{border-top:2px solid #bba98a
 .project-facts h2{font-size:clamp(34px,4.5vw,60px);line-height:1.1;margin:18px 0 20px}
 
 .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+.guide-article ul.checklist{list-style:none;padding:0;margin:10px 0;max-width:68ch}.guide-article ul.checklist li{border-top:1px solid var(--line);padding:10px 0 10px 30px;position:relative}.guide-article ul.checklist li::before{content:"\2713";position:absolute;left:4px;top:10px;color:var(--brass)}.guide-article h3{font-size:clamp(20px,2.2vw,26px);line-height:1.2;margin:26px 0 10px}
