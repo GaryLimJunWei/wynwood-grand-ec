@@ -3,3 +3,4 @@ Allow: /
 
 Sitemap: https://garylimjunwei.github.io/wynwood-grand-ec/sitemap.xml
 Sitemap: https://garylimjunwei.github.io/wynwood-grand-ec/image-sitemap.xml
+Sitemap: https://garylimjunwei.github.io/wynwood-grand-ec/feed.xml
