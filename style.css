@@ -82,3 +82,16 @@ footer .developer{letter-spacing:.01em}
   .guide-strip ul{gap:10px 12px}
   .guide-strip a{font-size:13px;line-height:1.4;padding-bottom:3px}
 }
+
+/* Key facts summary near the top of the homepage (batch 30) */
+.keyfacts{padding:26px 7vw 28px;border-bottom:1px solid var(--line);background:var(--paper)}
+.keyfacts .kicker{margin:0 0 8px}
+.keyfacts h2{font-size:clamp(26px,3vw,36px);letter-spacing:-.03em;line-height:1.15}
+.keyfacts p{max-width:84ch;margin:12px 0 0;font-size:15px;line-height:1.6}
+.keyfacts .kf-src{font-size:13px;color:#4a4a3c}
+.keyfacts .kf-src a{border-bottom:1px solid #c4b38a}
+@media(max-width:760px){
+  .keyfacts{padding:22px 5vw 24px}
+  .keyfacts p{font-size:14px;line-height:1.55}
+  .keyfacts .kf-src{font-size:12.5px}
+}
